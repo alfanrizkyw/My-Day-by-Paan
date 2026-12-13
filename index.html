@@ -588,7 +588,8 @@ function step(){
   }
   rafId=requestAnimationFrame(step);
 }
-function startFx(){ if(!rafId) rafId=requestAnimationFrame(step); }
+function startFx(){ if(reducedMotion())return; if(!rafId) rafId=requestAnimationFrame(step); }
+function reducedMotion(){ return window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches; }
 
 /* ================= DROPS ================= */
 function sprinkleDrops(el,n){
@@ -602,6 +603,7 @@ function sprinkleDrops(el,n){
     d.style.opacity=(0.30+Math.random()*0.32).toFixed(2);
     d.style.animationDuration=(4+Math.random()*5)+"s";
     d.style.animationDelay=(-Math.random()*7).toFixed(2)+"s";
+    if(reducedMotion())d.style.animation="none";
     drops.appendChild(d);
   }
   el.appendChild(drops);
