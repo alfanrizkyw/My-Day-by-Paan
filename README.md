@@ -8,4 +8,4 @@ The app pulls current weather data from the OpenWeatherMap API and displays it i
 
 Users can view comprehensive weather information such as temperature, humidity, wind speed, air pressure, UV index, visibility, and precipitation for over 40 cities in Indonesia, with quick access to popular cities like Jakarta, Surabaya, Bandung, Medan, and Denpasar.
 
-The app's key features include a translucent glass interface with water droplets on the panels, an animated sky that changes with the weather, a live precipitation radar map, hourly and 7-day forecasts, ambient rain and wind sound, weather-based activity suggestions, and a responsive design that works across all devices from 320px phones to wide desktops.
+The app's key features include a translucent glass interface, an animated sky that changes with the weather with a parallax scroll effect, a live precipitation radar map, hourly and 7-day forecasts, ambient rain and wind sound, weather-based activity suggestions, and a responsive design that works across all devices from 320px phones to wide desktops.
